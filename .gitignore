@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Env
+.env
+
+# Storage (векторная БД генерируется автоматически)
+storage/vector_db/
+storage/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
