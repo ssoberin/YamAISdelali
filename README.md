@@ -10,10 +10,10 @@
 
 Energy engineers at **Tatenergo JSC** (one of Russia's largest power generation companies) manually verify **100+ regulatory references** (GOST, SNiP, SP, PUE) in every Technical Specification document. This process:
 
-- ⏱️ Takes **4–6 hours per document**
-- 🧠 Is prone to **human error** (missed outdated standards)
-- 💸 Costs **₽500K–5M** per missed compliance issue during state expertise
-- 📋 Blocks **grid connection approvals** for new 236 MW generation units
+- Takes **4–6 hours per document**
+- Is prone to **human error** (missed outdated standards)
+- Costs **₽500K–5M** per missed compliance issue during state expertise
+- Blocks **grid connection approvals** for new 236 MW generation units
 
 ## ✨ Solution
 
@@ -124,4 +124,4 @@ LangChain Documentation
 GOST Assist API
 Татэнерго — Official Website
 
-### Authors: Khamidullova Samira, Gimaeva Alisa
+*Authors: Khamidullova Samira, Gimaeva Alisa*
