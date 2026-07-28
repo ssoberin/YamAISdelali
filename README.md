@@ -106,4 +106,22 @@ venv\Scripts\activate     # Windows
 # Install dependencies
 pip install -r requirements.txt
 ```
+### Run the Agent
+```bash
+# Validate a single document
+python agent_tools.py
 
+# Run tests
+pytest tests/
+
+# Start MCP server
+python mcp_tools/ntd_server.py
+```
+## References
+Model Context Protocol (MCP)
+ChromaDB Documentation
+LangChain Documentation
+GOST Assist API
+Татэнерго — Official Website
+
+### Authors: Khamidullova Samira, Gimaeva Alisa
