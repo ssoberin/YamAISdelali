@@ -27,7 +27,7 @@ An **LLM-powered agent** with a hybrid architecture (RAG + MCP tools) that:
 ---
 
 ## ️ Architecture
-<img width="805" height="944" alt="image" src="https://github.com/user-attachments/assets/4ff53c4f-e14e-4d09-a58f-b66ef56cc7e0" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/4ff53c4f-e14e-4d09-a58f-b66ef56cc7e0" />
 
 
 ---
@@ -105,3 +105,5 @@ venv\Scripts\activate     # Windows
 
 # Install dependencies
 pip install -r requirements.txt
+```
+
